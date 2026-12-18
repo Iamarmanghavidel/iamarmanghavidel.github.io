@@ -1,2 +1,9 @@
-# iamarmanghavidel.github.io
-Personal academic website of Arman Ghavidel | Machine Learning, Healthcare AI &amp; Research |
+# Arman Ghavidel — Academic Website
+
+Personal academic portfolio hosted with GitHub Pages.
+
+Pages: Home, Research, Publications, About.
+
+To publish: Settings → Pages → Deploy from a branch → main → /(root) → Save.
+
+Website: https://iamarmanghavidel.github.io
